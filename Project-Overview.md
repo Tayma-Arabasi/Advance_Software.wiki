@@ -1,0 +1,1 @@
+HealthPal is a comprehensive digital healthcare platform designed to provide Palestinians with access to medical support, remote consultations, medicine coordination, and donation-driven treatment sponsorships. The system bridges patients, doctors, donors, and NGOs to overcome the collapse or inaccessibility of local healthcare systems.
