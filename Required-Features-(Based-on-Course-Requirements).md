@@ -1,23 +1,33 @@
-These are mandatory features any team MUST implement:
-
 Backend Requirements
+REST API (Node.js + Express) Build a structured API using Express.js to serve all system functionalities.
 
-REST API (Node.js + Express)
+MySQL Database Relational database for storing users, appointments, donations, medications, notifications, etc.
 
-MySQL database
+Full API Documentation (Swagger/Postman) Comprehensive documentation of all endpoints with request/response examples.
 
-Full API documentation (Swagger/Postman)
+Authentication + Authorization (JWT) Secure login and role-based access control using JSON Web Tokens.
 
-Authentication + Authorization (JWT)
+User Roles Multiple roles: admin, doctor, patient, donor, volunteer, NGO.
 
-User roles (admin, doctor, patient, donor, volunteer, NGO, etc.)
+Error Handling + Validation Centralized error handling and input validation to ensure data integrity.
 
-Error handling + validation
+Logging (Requests + Errors) Log all requests and errors for monitoring and debugging.
 
-Logging (requests + errors)
+Testing (Unit + Integration) Automated tests to validate controllers, routes, and database interactions.
 
-Testing (unit + integration)
+External API Usage Integration with external APIs (Air Quality, WHO feeds, Translation, Medication info).
 
-External API usage
+Git Workflow & Version Control Collaborative development with Git branches, commits, and pull requests.
 
-Git workflow & version control
+📚 Documentation Requirements
+Architecture Description Clear explanation of system architecture (backend, database, external APIs, authentication).
+
+Motivation for Tech Choices Why Node.js + Express + MySQL were selected (scalability, security, maintainability).
+
+How to Run the Project Step-by-step guide: install dependencies, configure .env, run npm start.
+
+API Usage Guide Endpoint list with parameters, roles allowed, and sample requests/responses.
+
+Testing Explanation Description of unit and integration testing strategy, tools used (Jest/Mocha).
+
+Postman/Swagger Documentation Ready-to-use Postman collection or Swagger UI for API exploration.
