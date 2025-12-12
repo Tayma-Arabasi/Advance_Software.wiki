@@ -1,8 +1,7 @@
-Architecture Description – HealthPal (Backend Only)
 1. System Overview
-HealthPal is structured as a two‑tier architecture:
+HealthPal follows a two‑tier architecture:
 
-Application Layer (Backend) – REST API built with Node.js + Express, handling all business logic, authentication, authorization, and external integrations.
+Application Layer (Backend) – Node.js + Express REST API handling business logic, authentication, authorization, and external integrations.
 
 Data Layer (Database) – MySQL relational database storing structured healthcare data.
 
@@ -101,4 +100,24 @@ Deployment: Node.js backend hosted on a cloud service (Heroku, AWS, or similar).
 
 Scalability: Non‑blocking I/O supports real‑time features (chat, notifications).
 
-Future Expansion: Modular microservices (e.g., separate donation service, consultation service).
+Future Expansion: Modular microservices (e.g., separate donation service, consultation service).                  ┌───────────────────────┐
+                │   External APIs        │
+                │  (Air Quality, WHO,    │
+                │   Translation, Meds)   │
+                └───────────▲───────────┘
+                            │
+                            │
+┌───────────────┐     ┌─────┴─────┐     ┌───────────────┐
+│ Authentication │     │  Node.js  │     │   Controllers │
+│   & Roles      │◄───►│  Express  │◄───►│ (Users,       │
+│ (JWT, RBAC)    │     │   API     │     │  Doctors,     │
+└───────────────┘     └─────▲─────┘     │  Donations…)  │
+                            │            └───────────────┘
+                            │
+                     ┌──────┴──────┐
+                     │   MySQL DB   │
+                     │ (Users,      │
+                     │ Appointments,│
+                     │ Donations,   │
+                     │ Medications…)│
+                     └──────────────┘
